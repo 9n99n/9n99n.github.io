@@ -50,23 +50,21 @@ main {
 }
 
 .link-container {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 8px;
+    margin: 8px 0;
 }
 
 .activity-location-link a {
-    width: 39%;
+    box-sizing: border-box;
+    width: 100%;
     display: flex;
     align-items: center;
     text-decoration: none;
     color: #333;
     background: #f5f6fa;
-    margin: 8px 0;
     padding: 0 16px;
-}
-
-.activity-location-link a:nth-child(odd){
-    margin-right: 8px;
 }
 
 .activity-location-link a span {
@@ -97,7 +95,7 @@ main {
 .banner-link img {
     display: block;
     width: 100%;
-    max-width: 370px;
+    max-width: 400px;
     height: auto;
     transition: opacity 0.2s;
 }
@@ -128,8 +126,8 @@ footer p {
         display: block;
         padding: 8px;
     }
-    .activity-location-link a {
-        width: 90%;
+    .link-container {
+        grid-template-columns: 1fr;
     }
     p.bio {
         max-width: 100%;
